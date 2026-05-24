@@ -9,3 +9,4 @@ notebooks/*
 /data/
 /scenes/
 *-Copy*
+*.patch
